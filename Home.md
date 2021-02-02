@@ -8,7 +8,7 @@
 **Temario**
 
 
-*Que es el código creativo?
-*Animación
-*Interacción básica
-*Repetición
+-Que es el código creativo?
+-Animación
+-Interacción básica
+-Repetición
