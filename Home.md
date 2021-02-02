@@ -12,5 +12,5 @@ Brindar una introducción a herramientas programáticas que permitan generar vis
 
 - [¿Qué es el código creativo?](https://github.com/ccdtecno/Talleres2021-CC1/wiki/%C2%BFQu%C3%A9-es-el-c%C3%B3digo-creativo%3F)
 - [Animación](https://github.com/ccdtecno/Talleres2021-CC1/wiki/Animaci%C3%B3n)
-- Interacción básica
+- [Interacción básica](https://github.com/ccdtecno/Talleres2021-CC1/wiki/Interactividad-b%C3%A1sica)
 - Repetición
