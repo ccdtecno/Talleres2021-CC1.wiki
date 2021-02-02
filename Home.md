@@ -10,7 +10,7 @@ Brindar una introducción a herramientas programáticas que permitan generar vis
 **Temario**
 
 
-- ¿Que es el código creativo?
+- [¿Qué es el código creativo?](https://github.com/ccdtecno/Talleres2021-CC1/wiki/%C2%BFQu%C3%A9-es-el-c%C3%B3digo-creativo%3F)
 - Animación
 - Interacción básica
 - Repetición
