@@ -22,24 +22,24 @@ P5.js es una libreria y entorno de programación que utiliza el lenguaje de prog
 
 https://p5js.org/es/
 
--Creación de cuenta
--Interfaz 
--Configuraciones
--Ejecutar un código
--Canvas
--Consola
+* Creación de cuenta
+* Interfaz 
+* Configuraciones
+* Ejecutar un código
+* Canvas
+* Consola
 
 Composición
 
--Setup y Draw
--Funciones y argumentos
--Jerarquía del código
--Sistema de coordenadas X, Y 
--Formas básicas (ellipse, rect)
--Tamaño, posición
--Referencias https://p5js.org/es/reference/
--Comentarios
--Color RGB https://htmlcolorcodes.com/es/
+* Setup y Draw
+* Funciones y argumentos
+* Jerarquía del código
+* Sistema de coordenadas X, Y 
+* Formas básicas (ellipse, rect)
+* Tamaño, posición
+* Referencias https://p5js.org/es/reference/
+* Comentarios
+* Color RGB https://htmlcolorcodes.com/es/
 
 
 
@@ -51,5 +51,5 @@ Dibuja una forma o dibujo empleando formas primitivas. (Puedes crear un objeto, 
 
 Links
 
-https://www.facebook.com/groups/1498211857093519
-https://processingfoundation.org/
+* https://www.facebook.com/groups/1498211857093519
+* https://processingfoundation.org/
