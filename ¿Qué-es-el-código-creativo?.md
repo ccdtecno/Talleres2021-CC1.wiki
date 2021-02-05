@@ -7,4 +7,7 @@
 
 **Contenido**
 
+
 **Reto**
+
+Dibuja una forma o dibujo empleando formas primitivas. (Puedes crear un objeto, un personaje o un paisaje y comparte tu sketch. 
