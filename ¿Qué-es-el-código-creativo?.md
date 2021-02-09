@@ -15,7 +15,7 @@ El objetivo de la programación es generar conjuntos de instrucciones o escribir
 
 
 EJEMPLOS
-https://tylerxhobbs.com/essays?fbclid=IwAR3mxB3vq4ubm0LZlB4oh4W07dCl5Hx9-k7tFuBOCOoJgItKZjcvdF2TXIE
+*Emmanuel
 
 
 P5.js es una libreria y entorno de programación que utiliza el lenguaje de programación Javascript. 
@@ -31,10 +31,6 @@ https://p5js.org/es/
 
 Composición
 
-* Setup y Draw
-* Funciones y argumentos
-* Jerarquía del código
-* Sistema de coordenadas X, Y 
 * Formas básicas (ellipse, rect)
 * Tamaño, posición
 * Referencias https://p5js.org/es/reference/
