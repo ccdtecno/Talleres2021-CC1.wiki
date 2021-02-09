@@ -1,7 +1,7 @@
 **Objetivos de la sesión**
--Iteración por medio de for y while
--Bucles anidados
--Patrones
+- Iteración por medio de for y while
+- Bucles anidados
+- Patrones
 
 **Contenidos**
 
