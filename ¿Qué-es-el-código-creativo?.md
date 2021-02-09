@@ -11,7 +11,7 @@ Programación
 
 El objetivo de la programación es generar conjuntos de instrucciones o escribir algoritmos para lograr un objetivo. 
 
-* Otros lenguajes (CSS, HTML)
+* Otros lenguajes (Java, Python, C++)
 
 
 EJEMPLOS
