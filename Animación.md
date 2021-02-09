@@ -10,6 +10,6 @@
 * Setup y Draw
 * Funciones y argumentos
 * Jerarquía del código
-* Sistema de coordenadas X, Y 
+* Sistema de coordenadas x, y 
 
 **Reto**
