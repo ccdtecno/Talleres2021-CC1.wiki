@@ -7,4 +7,9 @@
 
 **Contenido**
 
+* Setup y Draw
+* Funciones y argumentos
+* Jerarquía del código
+* Sistema de coordenadas X, Y 
+
 **Reto**
