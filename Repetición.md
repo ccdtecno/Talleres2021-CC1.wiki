@@ -4,5 +4,7 @@
 - Patrones
 
 **Contenidos**
+* Estructura While
+* Estructura For
 
 **Reto**
