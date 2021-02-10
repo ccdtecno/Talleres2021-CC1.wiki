@@ -6,13 +6,21 @@
 - Animación básica 
 
 **Contenido**
-* Variable
-* Declaración de variable global
-* Sistema de coordenadas x, y 
-* Jerarquía del código
-* Setup y Draw
-* Funciones y argumentos
 
+
+* Sistema de coordenadas x, y 
+* Jerarquía del código 
+* setup() y  draw() 
+* Función: Forma de organiza un bloque de código
+*Argumento
+* Variable (1. Declarar 2 Inicializar 3 Usar)
+* Declaración de variable global 
+(crear una variable e integrarla al código)
+* mousePressed() ?
+*mao() ? 
+*random () ? 
 
 
 **Reto**
+
+Crear una o más variables para incrementar el tamaño, mover de posición o cambiar el color. 
