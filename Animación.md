@@ -12,7 +12,7 @@
 * Jerarquía del código 
 * setup() y  draw() 
 * Función: Forma de organiza un bloque de código
-*Argumento
+* Argumento: 
 * Variable (1. Declarar 2 Inicializar 3 Usar)
 * Declaración de variable global  (crear una variable e integrarla al código)
 * mouseX
