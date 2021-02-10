@@ -7,8 +7,8 @@
 **Contenidos**
 
 * IF - ELSE
-*TRUE o FALSE
-*println
+* TRUE o FALSE
+* println
 
 
 **Reto**
