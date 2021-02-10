@@ -6,10 +6,13 @@
 - Animación básica 
 
 **Contenido**
-
+* Variable
+* Declaración de variable global
+* Sistema de coordenadas x, y 
+* Jerarquía del código
 * Setup y Draw
 * Funciones y argumentos
-* Jerarquía del código
-* Sistema de coordenadas x, y 
+
+
 
 **Reto**
