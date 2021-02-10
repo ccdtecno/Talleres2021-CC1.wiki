@@ -34,7 +34,7 @@ Composición
 * Formas básicas (ellipse, rect)
 * Tamaño, posición
 * Referencias https://p5js.org/es/reference/
-* Comentarios
+* Comentarios  //     /*  */
 * Color RGB https://htmlcolorcodes.com/es/
 
 
