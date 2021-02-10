@@ -8,8 +8,9 @@
 
 * IF - ELSE
 * println
-* ELSE IF
-* AND, OR, NOT!
-* TRUE o FALSE
+* && AND, || OR, ! NOT
+* TRUE o FALSE variable
 
 **Reto**
+
+Crear una interfaz gráfica sencilla para generar un cambio en el canvas. 
