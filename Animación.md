@@ -23,4 +23,4 @@
 
 **Reto**
 
-Crear una o más variables para incrementar el tamaño, mover de posición o cambiar el color. 
+Crear una o más variables para incrementar el tamaño, mover de posición o cambiar el color de una forma o figura del sketch realizado.  
