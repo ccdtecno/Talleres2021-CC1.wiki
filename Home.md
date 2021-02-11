@@ -7,6 +7,8 @@ Brindar una introducción a herramientas programáticas que permitan generar vis
 
 **Fechas**
 
+* 9, 11, 16 y 18 de Marzo
+
 **Temario**
 
 
