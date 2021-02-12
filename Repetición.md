@@ -8,3 +8,5 @@
 * Estructura For
 
 **Reto**
+
+Crear un tablero con las estructuras. 
