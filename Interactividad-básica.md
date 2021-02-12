@@ -10,8 +10,8 @@
 * println
 * && AND, || OR, ! NOT
 * TRUE o FALSE variable
-* Función mouseIsPressed 
-* Función mousePressed
+* Función mouse 
+* Función key 
 
 **Reto**
 
