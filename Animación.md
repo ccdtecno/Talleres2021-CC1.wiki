@@ -16,8 +16,8 @@
 * Variable (1. Declarar 2 Inicializar 3 Usar)
 * Declaración de variable global  (crear una variable e integrarla al código)
 * mouseX
-* map() ? 
-* random () ? 
+* noise 
+* random  
 
 
 **Reto**
