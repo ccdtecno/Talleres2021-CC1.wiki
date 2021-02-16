@@ -31,6 +31,8 @@ https://p5js.org/es/
 
 Composición
 
+* Sistema de coordenadas x, y 
+* Jerarquía del código 
 * Formas básicas (ellipse, rect)
 * Tamaño, posición
 * Referencias https://p5js.org/es/reference/
