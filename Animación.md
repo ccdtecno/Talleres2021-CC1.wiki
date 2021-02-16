@@ -8,8 +8,7 @@
 **Contenido**
 
 
-* Sistema de coordenadas x, y 
-* Jerarquía del código 
+
 * setup() y  draw() 
 * Función: Forma de organiza un bloque de código
 * Argumento: 
