@@ -6,12 +6,12 @@
 
 **Contenidos**
 
+* TRUE / FALSE
+* Operadores de comparación
 * IF - ELSE
-* println
-* && AND, || OR, ! NOT
-* TRUE o FALSE variable
-* Función mouse 
-* Función key 
+* IF anidado
+* Funciones mouse 
+* Funciones key 
 
 **Reto**
 
